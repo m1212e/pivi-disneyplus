@@ -1,0 +1,15 @@
+{
+	"id": "disneyplus",
+	"name": "Disney+",
+	"version": "0.1.0",
+	"description": "Disney+ on the TV: catalog status and what is missing",
+	"protocol": 2,
+	"features": [
+		"screen"
+	],
+	"permissions": [],
+	"entryScreenId": "browse",
+	"icon": "<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" viewBox=\\\"0 0 48 48\\\"><rect width=\\\"48\\\" height=\\\"48\\\" rx=\\\"10\\\" fill=\\\"#0E1A3C\\\"/><path d=\\\"M24 12l13 10-13 10-13-10zm0 3.5L14 22l10 6.5L34 22z\\\" fill=\\\"#FFFFFF\\\"/></svg>",
+	"primaryColor": "#0e1a3c",
+	"secondaryColor": "#1a1a2e"
+}
